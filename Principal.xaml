@@ -1,0 +1,26 @@
+﻿<Window x:Class="Interfaces.Principal"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Interfaces"
+        mc:Ignorable="d"
+        Title="Principal" Height="450" Width="800">
+    <Grid Background="#FFF7B1CA">
+        <Menu HorizontalAlignment="Left" Height="33" Margin="10,10,0,0" VerticalAlignment="Top" Width="774">
+            <MenuItem Header="Básicas" Background="#FFFF62CE" Height="36" Width="112" FontFamily="Cooper Black" FontSize="22" BorderBrush="White" Foreground="White">
+                <MenuItem Header="Mascotas" Click="MenuItem_Click"/>
+                <MenuItem Header="Funcinarios" Click="MenuItem_Click_1"/>
+            </MenuItem>
+
+        </Menu>
+        <Menu HorizontalAlignment="Center" Height="33" Margin="-420,10,0,0" VerticalAlignment="Top" Width="Auto">
+            <MenuItem Header="Informes" Background="#FFFF62CE" Height="36" Width="124" FontFamily="Cooper Black" FontSize="22" BorderBrush="White" Foreground="White" Cursor="">
+                <MenuItem Header="Lista de Mascotas" Click="MenuItem_Click2"/>
+               
+            </MenuItem>
+
+        </Menu>
+        <Label Content="VETERINARIA" HorizontalAlignment="Center" VerticalAlignment="Center" Height="126" Width="636" BorderBrush="White" FontFamily="Old English Text MT" FontSize="72" Foreground="White"/>
+    </Grid>
+</Window>

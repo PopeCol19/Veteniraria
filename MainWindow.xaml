@@ -1,0 +1,57 @@
+﻿<Window x:Class="Interfaces.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Interfaces"
+        mc:Ignorable="d"
+        Title="MASCOTAS" Height="450" Width="800" Background="#FFE7AFF1">
+    <Grid x:Name="Mascota" Background="#FFF7B1CA" OpacityMask="Black">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="7*"/>
+            <ColumnDefinition Width="26*"/>
+            <ColumnDefinition Width="0*"/>
+            <ColumnDefinition Width="41*"/>
+            <ColumnDefinition Width="0*"/>
+            <ColumnDefinition Width="0*"/>
+            <ColumnDefinition Width="726*"/>
+        </Grid.ColumnDefinitions>
+        <Label Grid.Column="6" Content="MASCOTAS" HorizontalAlignment="Left" Margin="177,10,0,0" VerticalAlignment="Top" Width="329" FontFamily="Cooper Black" FontSize="48" FontStyle="Italic" Opacity="0.98" Foreground="#FFFCF5F5"/>
+        <TextBox Grid.Column="6" HorizontalAlignment="Left" Margin="70,97,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="394" Height="33"/>
+        <Label Grid.Column="1" Content="EDAD:" HorizontalAlignment="Left" Margin="20,201,0,0" VerticalAlignment="Top" Grid.ColumnSpan="6" Height="40" Width="89" FontSize="22" FontFamily="Cooper Black" Foreground="White"/>
+        <TextBox x:Name="txtNombre" Grid.Column="6" HorizontalAlignment="Left" Margin="70,150,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="394" Height="34"/>
+        <TextBox x:Name="txtEdad" Grid.Column="6" HorizontalAlignment="Left" Margin="70,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" Width="394" Height="33" TextChanged="txtEdad_TextChanged"/>
+        <Label Grid.Column="3" Content="Label" HorizontalAlignment="Left" Margin="31,137,0,0" VerticalAlignment="Top"/>
+        <Label Grid.Column="3" Content="Label" HorizontalAlignment="Left" Margin="36,163,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="txtCodigo" Grid.Column="6" HorizontalAlignment="Left" Margin="70,97,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="394" Height="33"/>
+        <Label Grid.Column="1" Content="CODIGO:" HorizontalAlignment="Left" Margin="22,97,0,0" VerticalAlignment="Top" Grid.ColumnSpan="6" Foreground="White" FontFamily="Cooper Black" FontSize="22"/>
+        <Label Grid.Column="1" Content="NOMBRE:" HorizontalAlignment="Left" Margin="18,149,0,0" VerticalAlignment="Top" Foreground="White" FontFamily="Cooper Black" FontSize="22" Grid.ColumnSpan="6"/>
+        <Label Grid.Column="1" Content="RAZA:" HorizontalAlignment="Left" Margin="21,259,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5" Foreground="White" FontFamily="Cooper Black" FontSize="22" Grid.ColumnSpan="6">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="-0.82"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+        <TextBox x:Name="txtRaza" Grid.Column="6" HorizontalAlignment="Left" Margin="70,264,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="394" Height="34"/>
+        <Image Grid.Column="6" HorizontalAlignment="Left" Height="258" Margin="504,47,0,0" VerticalAlignment="Top" Width="319" Source="/65c11c878f35cf90c1c6d4f7f6333f20.jpg" OpacityMask="Black"/>
+        <Button Grid.Column="1" Content="GUARDAR" HorizontalAlignment="Left" Margin="22,345,0,0" VerticalAlignment="Top" Click="Button_Click" Grid.ColumnSpan="6" Height="50" Width="136" FontFamily="Cooper Black" FontSize="22" Background="#FFFF62CE" Foreground="White"/>
+        <Button Grid.Column="6" Content="ELIMINAR" HorizontalAlignment="Left" Margin="144,345,0,0" VerticalAlignment="Top" Click="Button_Click" Height="50" Width="136" FontFamily="Cooper Black" FontSize="22" Background="#FFFF62CE" Foreground="White"/>
+        <Button Grid.Column="6" Content="CONSULTAR" HorizontalAlignment="Left" Margin="529,345,0,0" VerticalAlignment="Top" Click="Button_Click" Height="50" Width="157" FontFamily="Cooper Black" FontSize="22" Background="#FFFF62CE" Foreground="White"/>
+        <Button Grid.Column="6" Content="ACTUALIZAR" HorizontalAlignment="Left" Margin="326,345,0,0" VerticalAlignment="Top" Click="Button_Click" Height="50" Width="170" FontFamily="Cooper Black" FontSize="22" Background="#FFFF62CE" Foreground="White"/>
+        <Button Content="VOLVER" 
+        Grid.Column="6" 
+        HorizontalAlignment="Left" 
+        Margin="558,25,0,0" 
+        VerticalAlignment="Top" 
+        Height="35" Width="100" 
+        FontFamily="Cooper Black" 
+        FontSize="16" 
+        Background="#FFB2EBF2" 
+        Foreground="#FF008B9B" 
+        Click="btnVolver_Click"/>
+    </Grid>
+</Window>

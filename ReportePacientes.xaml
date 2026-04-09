@@ -1,0 +1,48 @@
+﻿<Window x:Class="Interfaces.ReportePacientes"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Informe Diario de Pacientes" Height="500" Width="700" Background="#FFF7B1CA">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Label Content="PACIENTES DE HOY" HorizontalAlignment="Center" 
+               FontFamily="Cooper Black" FontSize="36" Foreground="White" Margin="0,0,0,20"/>
+
+        <DataGrid x:Name="dgReporte" Grid.Row="1" AutoGenerateColumns="False" 
+                  IsReadOnly="True" GridLinesVisibility="Horizontal" 
+                  Background="White" BorderBrush="#FFFF62CE" BorderThickness="2"
+                  HorizontalGridLinesBrush="#F8BBD0" RowBackground="#FFF1F8">
+
+            <DataGrid.ColumnHeaderStyle>
+                <Style TargetType="DataGridColumnHeader">
+                    <Setter Property="Background" Value="#FFFF62CE"/>
+                    <Setter Property="Foreground" Value="White"/>
+                    <Setter Property="FontWeight" Value="Bold"/>
+                    <Setter Property="Padding" Value="10"/>
+                </Style>
+            </DataGrid.ColumnHeaderStyle>
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Cod." Binding="{Binding Codigo}" Width="60"/>
+                <DataGridTextColumn Header="Nombre Mascota" Binding="{Binding Nombre}" Width="*"/>
+                <DataGridTextColumn Header="Raza" Binding="{Binding Raza}" Width="*"/>
+                <DataGridTextColumn Header="Edad" Binding="{Binding Edad}" Width="60"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,15,0,0">
+            <Label Content="Total Pacientes:" FontFamily="Cooper Black" FontSize="18" Foreground="White"/>
+            <Border Background="White" CornerRadius="5" Padding="10,2" Margin="5,0,0,0">
+                <TextBlock x:Name="txtTotalPacientes" Text="0" FontSize="18" FontWeight="Bold" Foreground="#FFFF62CE"/>
+            </Border>
+        </StackPanel>
+        <Button Content="EXPORTAR PDF" 
+        Click="btnExportarPDF_Click" 
+        Background="#FFD81B60" Foreground="White" 
+        FontFamily="Cooper Black" Margin="0,13,525,0" Grid.Row="2"/>
+    </Grid>
+</Window>

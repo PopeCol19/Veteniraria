@@ -1,0 +1,34 @@
+﻿<Window x:Class="Interfaces.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Interfaces"
+        mc:Ignorable="d"
+        Title="FUNCIONARIOS" Height="450" Width="800">
+    <Grid Background="#FFF7B1CA">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="33*"/>
+            <ColumnDefinition Width="7*"/>
+            <ColumnDefinition Width="12*"/>
+            <ColumnDefinition Width="115*"/>
+            <ColumnDefinition Width="32*"/>
+            <ColumnDefinition Width="65*"/>
+            <ColumnDefinition Width="68*"/>
+            <ColumnDefinition Width="468*"/>
+        </Grid.ColumnDefinitions>
+        <Label Grid.Column="5" Content="FUNCIONARIOS" HorizontalAlignment="Left" Margin="33,10,0,0" VerticalAlignment="Top" Grid.ColumnSpan="3" Foreground="#FFFDFDFD" FontSize="36" FontFamily="Cooper Black"/>
+        <Label Grid.Column="3" HorizontalAlignment="Left" Margin="105,72,0,0" VerticalAlignment="Top">
+            <Label Content="Label" Width="67"/>
+        </Label>
+        <Label Grid.Column="3" Content="CEDULA:" HorizontalAlignment="Center" Margin="0,90,0,0" VerticalAlignment="Top" Foreground="White" FontFamily="Cooper Black" FontSize="22" Width="152"/>
+        <TextBox Grid.Column="4" Grid.ColumnSpan="4" HorizontalAlignment="Left" Margin="0,90,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="381" Height="35"/>
+        <Label Grid.Column="2" Content="NOMBRE:" HorizontalAlignment="Center" Margin="0,147,0,0" VerticalAlignment="Top" Foreground="White" FontFamily="Cooper Black" FontSize="22" Width="152" Grid.ColumnSpan="3"/>
+        <TextBox Grid.Column="4" Grid.ColumnSpan="4" HorizontalAlignment="Left" Margin="0,147,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="381" Height="35"/>
+        <Button Content="GUARDAR" HorizontalAlignment="Left" Margin="29,345,0,0" VerticalAlignment="Top" Click="Button_Click" Grid.ColumnSpan="4" Height="50" Width="136" FontFamily="Cooper Black" FontSize="22" Background="#FFFF62CE" Foreground="White"/>
+        <Button Grid.Column="5" Content="ELIMINAR" HorizontalAlignment="Left" Margin="17,345,0,0" VerticalAlignment="Top" Click="Button_Click" Height="50" Width="136" FontFamily="Cooper Black" FontSize="22" Background="#FFFF62CE" Foreground="White" Grid.ColumnSpan="3"/>
+        <Button Grid.Column="7" Content="CONSULTAR" HorizontalAlignment="Left" Margin="271,345,0,0" VerticalAlignment="Top" Click="Button_Click" Height="50" Width="157" FontFamily="Cooper Black" FontSize="22" Background="#FFFF62CE" Foreground="White"/>
+        <Button Grid.Column="7" Content="ACTUALIZAR" HorizontalAlignment="Left" Margin="68,345,0,0" VerticalAlignment="Top" Click="Button_Click" Height="50" Width="170" FontFamily="Cooper Black" FontSize="22" Background="#FFFF62CE" Foreground="White"/>
+
+    </Grid>
+</Window>
